@@ -1,0 +1,17 @@
+@"
+# Entorno virtual
+Include/
+Lib/
+Scripts/
+venv/
+pyvenv.cfg
+
+# Cache de Python/pytest
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Reportes y capturas de fallo
+reporte.html
+fallo_*.png
+"@ | Set-Content .gitignore
